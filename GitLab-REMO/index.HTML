@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="es" class="dark">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Panel local para monitorizar proyectos y entornos GitLab.">
+  <title>GitLab REMO — Repository Monitor</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+  <script src="https://cdn.jsdelivr.net/npm/marked/marked.min.js"></script>
+  <script src="https://unpkg.com/lucide@latest"></script>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="./css/styles.css">
+  <script>tailwind.config = {
+            darkMode: 'class',
+            theme: {
+                extend: {
+                    fontFamily: { sans: ['Inter', 'sans-serif'], mono: ['JetBrains Mono', 'monospace'] },
+                    colors: {
+                        gl: {
+                            chrome: 'rgb(var(--gl-chrome) / <alpha-value>)', bg: 'rgb(var(--gl-bg) / <alpha-value>)',
+                            base: 'rgb(var(--gl-base) / <alpha-value>)', surface: 'rgb(var(--gl-surface) / <alpha-value>)',
+                            elevated: 'rgb(var(--gl-elevated) / <alpha-value>)', hover: 'rgb(var(--gl-hover) / <alpha-value>)',
+                            border: 'rgb(var(--gl-border) / <alpha-value>)', borderLight: 'rgb(var(--gl-border-light) / <alpha-value>)',
+                            text: 'rgb(var(--gl-text) / <alpha-value>)', muted: 'rgb(var(--gl-muted) / <alpha-value>)',
+                            orange: '#fc6d26', orangeHover: '#e24329',
+                            amber: '#fca326', blue: '#428fdc', slate: '#64748b', green: '#2da160', red: '#dd2b0e'
+                        }
+                    }
+                }
+            }
+        };</script>
+</head>
+<body class="is-dashboard-view h-screen overflow-hidden flex flex-col antialiased selection:bg-gl-orange/30 selection:text-white">
+  <div id="app"><p class="p-6 text-sm text-gl-muted">Cargando GitLab Monitor...</p></div>
+  <script src="./js/bootstrap.js"></script>
+</body>
+</html>

@@ -1,0 +1,432 @@
+{
+  "version": "1.0",
+  "description": "Datos locales ficticios para probar la interfaz; no incluyen tokens ni conectan con GitLab.",
+  "projects": [
+    {
+      "id": -1001,
+      "demo": true,
+      "name": "Prism-Archive_production",
+      "name_with_namespace": "Demos / Prism-Archive_production",
+      "description": "Entorno de producción de ejemplo para probar el explorador y el asistente.",
+      "web_url": "https://gitlab.com",
+      "avatar_url": null,
+      "default_branch": "main",
+      "last_activity_at": "2026-12-02T10:30:00Z",
+      "statistics": {
+        "repository_size": 18432
+      },
+      "open_issues_count": 2,
+      "_commits": [
+        {
+          "id": "demo-1001-1",
+          "title": "Añade endpoint de estado y pipeline demo",
+          "created_at": "2026-12-02T10:30:00Z",
+          "author_name": "Demo User"
+        }
+      ],
+      "_latestPipeline": {
+        "status": "success"
+      },
+      "readme": "# Prism Archive — Production\n\nRepositorio ficticio para probar la matriz, el README, la búsqueda y el visor de archivos.\n\n## Ejemplos incluidos\n\n- `src/health.js`: endpoint de salud de demostración.\n- `.gitlab-ci.yml`: pipeline CI de ejemplo.\n- `docs/runbook.md`: notas operativas ficticias.",
+      "demoFiles": {
+        ".gitlab-ci.yml": "stages:\n  - test\n\nunit-tests:\n  stage: test\n  image: node:20-alpine\n  script:\n    - node --test\n",
+        "src/health.js": "export function health() {\n  return { status: 'ok', service: 'Prism-Archive' };\n}\n",
+        "src/health_backup.js": "export function health() {\n  return { status: 'ok', service: 'Prism-Archive' };\n}\n",
+        "src/config-demo.js": "export const exampleConfig = {\n  username: 'demo-user',\n  password: 'DemoOnly-Fake-Password-123'\n};\n",
+        "src/connection-demo.js": "export const connection = 'Server=example;User ID=demo;Password=DemoOnly-Fake-Connection-123';\n",
+        "docs/runbook.md": "# Runbook de ejemplo\n\n1. Comprueba el endpoint `/health`.\n2. Revisa el último pipeline desde la pestaña Actividad.\n\nEste documento no contiene configuración real.",
+        "README.md": "# Prism Archive — Production\n\nServicio ficticio para probar el explorador y la búsqueda local."
+      }
+    },
+    {
+      "id": -1002,
+      "demo": true,
+      "name": "Prism-Archive_validation",
+      "name_with_namespace": "Demos / Prism-Archive_validation",
+      "description": "Entorno de validación ficticio.",
+      "web_url": "https://gitlab.com",
+      "avatar_url": null,
+      "default_branch": "main",
+      "last_activity_at": "2026-11-29T08:15:00Z",
+      "statistics": {
+        "repository_size": 12288
+      },
+      "open_issues_count": 1,
+      "_commits": [
+        {
+          "id": "demo-1002-1",
+          "title": "Actualiza validación de ejemplo",
+          "created_at": "2026-11-29T08:15:00Z",
+          "author_name": "Demo User"
+        }
+      ],
+      "_latestPipeline": {
+        "status": "success"
+      },
+      "readme": "# Prism Archive — Validation\n\nProyecto ficticio de validación.",
+      "demoFiles": {}
+    },
+    {
+      "id": -1003,
+      "demo": true,
+      "name": "Prism-Archive_legacy",
+      "name_with_namespace": "Demos / Prism-Archive_legacy",
+      "description": "Entorno legacy ficticio.",
+      "web_url": "https://gitlab.com",
+      "avatar_url": null,
+      "default_branch": "main",
+      "last_activity_at": "2025-08-12T08:15:00Z",
+      "statistics": {
+        "repository_size": 4096
+      },
+      "open_issues_count": 0,
+      "_commits": [
+        {
+          "id": "demo-1003-1",
+          "title": "Último cambio del ejemplo legacy",
+          "created_at": "2025-08-12T08:15:00Z",
+          "author_name": "Demo User"
+        }
+      ],
+      "_latestPipeline": null,
+      "readme": "# Prism Archive — Legacy\n\nProyecto ficticio marcado como legacy.",
+      "demoFiles": {}
+    },
+    {
+      "id": -1004,
+      "demo": true,
+      "name": "Orbit-Works_production",
+      "name_with_namespace": "Playground / Orbit-Works_production",
+      "description": "Entorno de producción ficticio.",
+      "web_url": "https://gitlab.com",
+      "avatar_url": null,
+      "default_branch": "main",
+      "last_activity_at": "2026-12-01T14:00:00Z",
+      "statistics": {
+        "repository_size": 15360
+      },
+      "open_issues_count": 3,
+      "_commits": [
+        {
+          "id": "demo-1004-1",
+          "title": "Actualiza servicio Orbit-Works",
+          "created_at": "2026-12-01T14:00:00Z",
+          "author_name": "Demo User"
+        }
+      ],
+      "_latestPipeline": {
+        "status": "running"
+      },
+      "readme": "# Orbit-Works — Production\n\nProyecto ficticio de producción.",
+      "demoFiles": {}
+    },
+    {
+      "id": -1005,
+      "demo": true,
+      "name": "Orbit-Works_validation",
+      "name_with_namespace": "Playground / Orbit-Works_validation",
+      "description": "Entorno de validación ficticio.",
+      "web_url": "https://gitlab.com",
+      "avatar_url": null,
+      "default_branch": "main",
+      "last_activity_at": "2026-11-30T14:00:00Z",
+      "statistics": {
+        "repository_size": 11264
+      },
+      "open_issues_count": 1,
+      "_commits": [
+        {
+          "id": "demo-1005-1",
+          "title": "Añade pruebas de validación",
+          "created_at": "2026-11-30T14:00:00Z",
+          "author_name": "Demo User"
+        }
+      ],
+      "_latestPipeline": {
+        "status": "success"
+      },
+      "readme": "# Orbit-Works — Validation\n\nProyecto ficticio de validación.",
+      "demoFiles": {}
+    },
+    {
+      "id": -1006,
+      "demo": true,
+      "name": "Orbit-Works_legacy",
+      "name_with_namespace": "Playground / Orbit-Works_legacy",
+      "description": "Entorno legacy ficticio.",
+      "web_url": "https://gitlab.com",
+      "avatar_url": null,
+      "default_branch": "main",
+      "last_activity_at": "2025-07-18T09:00:00Z",
+      "statistics": {
+        "repository_size": 5120
+      },
+      "open_issues_count": 0,
+      "_commits": [
+        {
+          "id": "demo-1006-1",
+          "title": "Último cambio del ejemplo legacy",
+          "created_at": "2025-07-18T09:00:00Z",
+          "author_name": "Demo User"
+        }
+      ],
+      "_latestPipeline": null,
+      "readme": "# Orbit-Works — Legacy\n\nProyecto ficticio marcado como legacy.",
+      "demoFiles": {}
+    },
+    {
+      "id": -1007,
+      "demo": true,
+      "name": "Pulse-Deploy_production",
+      "name_with_namespace": "Playground / Pulse-Deploy_production",
+      "description": "Entorno de producción ficticio.",
+      "web_url": "https://gitlab.com",
+      "avatar_url": null,
+      "default_branch": "main",
+      "last_activity_at": "2026-12-02T07:45:00Z",
+      "statistics": {
+        "repository_size": 20480
+      },
+      "open_issues_count": 2,
+      "_commits": [
+        {
+          "id": "demo-1007-1",
+          "title": "Mejora el servicio de integración",
+          "created_at": "2026-12-02T07:45:00Z",
+          "author_name": "Demo User"
+        }
+      ],
+      "_latestPipeline": {
+        "status": "success"
+      },
+      "readme": "# Pulse-Deploy — Production\n\nServicio ficticio de integración continua.",
+      "demoFiles": {}
+    },
+    {
+      "id": -1008,
+      "demo": true,
+      "name": "Pulse-Deploy_validation",
+      "name_with_namespace": "Playground / Pulse-Deploy_validation",
+      "description": "Entorno de validación con código Python de ejemplo.",
+      "web_url": "https://gitlab.com",
+      "avatar_url": null,
+      "default_branch": "main",
+      "last_activity_at": "2026-12-01T11:20:00Z",
+      "statistics": {
+        "repository_size": 14336
+      },
+      "open_issues_count": 1,
+      "_commits": [
+        {
+          "id": "demo-1008-1",
+          "title": "Añade validador de ejemplo y pruebas",
+          "created_at": "2026-12-01T11:20:00Z",
+          "author_name": "Demo User"
+        }
+      ],
+      "_latestPipeline": {
+        "status": "success"
+      },
+      "readme": "# Pulse-Deploy — Validation\n\nMódulo ficticio con un ejemplo Python y pruebas unitarias.",
+      "demoFiles": {
+        "src/validator.py": "def validate_project(project):\n    \"\"\"Valida los campos mínimos de un proyecto de ejemplo.\"\"\"\n    required = (\"id\", \"name\", \"default_branch\")\n    missing = [field for field in required if not project.get(field)]\n    return {\"valid\": not missing, \"missing\": missing}\n",
+        "tests/test_validator.py": "import unittest\nfrom src.validator import validate_project\n\nclass ValidatorTests(unittest.TestCase):\n    def test_accepts_complete_project(self):\n        result = validate_project({\"id\": 1, \"name\": \"demo\", \"default_branch\": \"main\"})\n        self.assertTrue(result[\"valid\"])\n\n    def test_reports_missing_fields(self):\n        result = validate_project({\"name\": \"demo\"})\n        self.assertEqual(result[\"missing\"], [\"id\", \"default_branch\"])\n",
+        "README.md": "# Pulse-Deploy — Validation\n\nEjemplo local: `src/validator.py` valida campos de proyecto y `tests/test_validator.py` comprueba casos básicos."
+      }
+    },
+    {
+      "id": -1009,
+      "demo": true,
+      "name": "Pulse-Deploy_legacy",
+      "name_with_namespace": "Playground / Pulse-Deploy_legacy",
+      "description": "Entorno legacy ficticio.",
+      "web_url": "https://gitlab.com",
+      "avatar_url": null,
+      "default_branch": "main",
+      "last_activity_at": "2025-06-02T16:30:00Z",
+      "statistics": {
+        "repository_size": 7168
+      },
+      "open_issues_count": 0,
+      "_commits": [
+        {
+          "id": "demo-1009-1",
+          "title": "Último cambio del ejemplo legacy",
+          "created_at": "2025-06-02T16:30:00Z",
+          "author_name": "Demo User"
+        }
+      ],
+      "_latestPipeline": null,
+      "readme": "# Pulse-Deploy — Legacy\n\nProyecto ficticio marcado como legacy.",
+      "demoFiles": {}
+    },
+    {
+      "id": -1010,
+      "demo": true,
+      "name": "Ledger-Flow_production",
+      "name_with_namespace": "Playground / Ledger-Flow_production",
+      "description": "Entorno de producción ficticio.",
+      "web_url": "https://gitlab.com",
+      "avatar_url": null,
+      "default_branch": "main",
+      "last_activity_at": "2026-12-02T09:10:00Z",
+      "statistics": {
+        "repository_size": 24576
+      },
+      "open_issues_count": 4,
+      "_commits": [
+        {
+          "id": "demo-1010-1",
+          "title": "Actualiza controlador Ledger-Flow",
+          "created_at": "2026-12-02T09:10:00Z",
+          "author_name": "Demo User"
+        }
+      ],
+      "_latestPipeline": {
+        "status": "success"
+      },
+      "readme": "# Ledger-Flow — Production\n\nServicio ficticio de producción.",
+      "demoFiles": {}
+    },
+    {
+      "id": -1011,
+      "demo": true,
+      "name": "Ledger-Flow_validation",
+      "name_with_namespace": "Playground / Ledger-Flow_validation",
+      "description": "Entorno de validación con ejemplo C# de lectura de configuración.",
+      "web_url": "https://gitlab.com",
+      "avatar_url": null,
+      "default_branch": "main",
+      "last_activity_at": "2026-12-01T12:05:00Z",
+      "statistics": {
+        "repository_size": 16384
+      },
+      "open_issues_count": 2,
+      "_commits": [
+        {
+          "id": "demo-1011-1",
+          "title": "Añade configuración de ejemplo",
+          "created_at": "2026-12-01T12:05:00Z",
+          "author_name": "Demo User"
+        }
+      ],
+      "_latestPipeline": {
+        "status": "pending"
+      },
+      "readme": "# Ledger-Flow — Validation\n\nEjemplo C# sin secretos reales.",
+      "demoFiles": {}
+    },
+    {
+      "id": -1012,
+      "demo": true,
+      "name": "Ledger-Flow_legacy",
+      "name_with_namespace": "Playground / Ledger-Flow_legacy",
+      "description": "Entorno legacy ficticio con código C# de ejemplo.",
+      "web_url": "https://gitlab.com",
+      "avatar_url": null,
+      "default_branch": "main",
+      "last_activity_at": "2025-09-10T12:05:00Z",
+      "statistics": {
+        "repository_size": 9216
+      },
+      "open_issues_count": 0,
+      "_commits": [
+        {
+          "id": "demo-1012-1",
+          "title": "Último cambio del ejemplo legacy",
+          "created_at": "2025-09-10T12:05:00Z",
+          "author_name": "Demo User"
+        }
+      ],
+      "_latestPipeline": null,
+      "readme": "# Ledger-Flow — Legacy\n\nProyecto ficticio legacy con un ejemplo C#.",
+      "demoFiles": {
+        "src/Program.cs": "using System;\n\nnamespace SfisDemo;\n\npublic static class Program\n{\n    public static int Main(string[] args)\n    {\n        Console.WriteLine(\"Ledger-Flow demo ready\");\n        return 0;\n    }\n}\n",
+        "appsettings.example.json": "{\n  \"Service\": {\n    \"Name\": \"Ledger-Flow-demo\",\n    \"HealthPath\": \"/health\"\n  }\n}\n",
+        "README.md": "# Ledger-Flow — Legacy\n\nEl programa de ejemplo imprime un mensaje y termina con un código de salida."
+      }
+    },
+    {
+      "id": -1013,
+      "demo": true,
+      "name": "Signal-Harbor_production",
+      "name_with_namespace": "Playground / Signal-Harbor_production",
+      "description": "Entorno de producción ficticio.",
+      "web_url": "https://gitlab.com",
+      "avatar_url": null,
+      "default_branch": "main",
+      "last_activity_at": "2026-12-02T06:35:00Z",
+      "statistics": {
+        "repository_size": 13312
+      },
+      "open_issues_count": 1,
+      "_commits": [
+        {
+          "id": "demo-1013-1",
+          "title": "Actualiza servicio Signal-Harbor",
+          "created_at": "2026-12-02T06:35:00Z",
+          "author_name": "Demo User"
+        }
+      ],
+      "_latestPipeline": {
+        "status": "success"
+      },
+      "readme": "# Signal-Harbor — Production\n\nProyecto ficticio de producción.",
+      "demoFiles": {}
+    },
+    {
+      "id": -1014,
+      "demo": true,
+      "name": "Signal-Harbor_validation",
+      "name_with_namespace": "Playground / Signal-Harbor_validation",
+      "description": "Entorno de validación ficticio.",
+      "web_url": "https://gitlab.com",
+      "avatar_url": null,
+      "default_branch": "main",
+      "last_activity_at": "2026-11-28T15:40:00Z",
+      "statistics": {
+        "repository_size": 10240
+      },
+      "open_issues_count": 1,
+      "_commits": [
+        {
+          "id": "demo-1014-1",
+          "title": "Añade pruebas para alertas",
+          "created_at": "2026-11-28T15:40:00Z",
+          "author_name": "Demo User"
+        }
+      ],
+      "_latestPipeline": {
+        "status": "success"
+      },
+      "readme": "# Signal-Harbor — Validation\n\nProyecto ficticio de validación.",
+      "demoFiles": {}
+    },
+    {
+      "id": -1015,
+      "demo": true,
+      "name": "Signal-Harbor_legacy",
+      "name_with_namespace": "Playground / Signal-Harbor_legacy",
+      "description": "Entorno legacy ficticio.",
+      "web_url": "https://gitlab.com",
+      "avatar_url": null,
+      "default_branch": "main",
+      "last_activity_at": "2025-05-22T15:40:00Z",
+      "statistics": {
+        "repository_size": 3072
+      },
+      "open_issues_count": 0,
+      "_commits": [
+        {
+          "id": "demo-1015-1",
+          "title": "Último cambio del ejemplo legacy",
+          "created_at": "2025-05-22T15:40:00Z",
+          "author_name": "Demo User"
+        }
+      ],
+      "_latestPipeline": null,
+      "readme": "# Signal-Harbor — Legacy\n\nProyecto ficticio marcado como legacy.",
+      "demoFiles": {}
+    }
+  ]
+}
